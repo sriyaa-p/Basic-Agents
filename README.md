@@ -99,7 +99,7 @@ The resilient agent explores fault tolerance and workflow recovery.
 
 This demonstrates an important property of production-grade AI systems: reliability.
 
-![Resilient Agent](agent-workflow-ss/resilient-test-agent_ss.png)
+![Resilient Agent](agent-workflow-ss/resilient-test-agent-ss.png)
 
 ---
 
